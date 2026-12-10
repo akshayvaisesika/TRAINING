@@ -1,4 +1,3 @@
-
 '''LINEAR SEARCHING'''
 
 # pos=-1
