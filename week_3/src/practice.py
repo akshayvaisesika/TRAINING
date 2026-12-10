@@ -1,5 +1,14 @@
-﻿from src.data_structures.singly_linked_list import LinkedList, find_middle
+﻿pos=-1
+def search(list,target):
+    for i in range(len(list)):
+        if list[i]==target:
+            globals()['pos']=i
+            return True
 
-ll = LinkedList([10, 20, 30, 40, 50])
-ll.display()
-print("Middle:", find_middle(ll.head).data)
+list=[1,2,3,4,7,9,10,27,49]
+target=10
+
+if search(list,target):
+    print('element found at index ',pos)
+else:
+    print("not found")
